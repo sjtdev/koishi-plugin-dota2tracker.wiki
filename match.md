@@ -2,9 +2,9 @@
 ![match1.png](./images/match1/match1.png)
   
 ##### ① 英雄选择顺序，不考虑禁用序号，对阶段做出了区分样式：
-* <span style="color:red;background-color:#444;padding:2px;">1-4手</span>为第一阶段，
-* <span style="color:yellow;background-color:#444;padding:2px;">5-8手</span>为第二阶段，
-* <span style="color:green;background-color:#444;padding:2px;">9-10手</span>为最后阶段
+* <span style="color:red;background-color:#444;padding:2px;">1-4手</span>为第一阶段，显示为红色。
+* <span style="color:yellow;background-color:#444;padding:2px;">5-8手</span>为第二阶段，显示为黄色。
+* <span style="color:green;background-color:#444;padding:2px;">9-10手</span>为最后阶段，显示为绿色。
 ##### ② 分路
 ##### ③ 分别为KDA 参战率 参葬率（死亡数在团队中的占比）
 ##### ④ 财产总和 输出经济比（此值越大经济转化输出比率越大）
