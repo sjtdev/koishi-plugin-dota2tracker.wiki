@@ -7,13 +7,17 @@
 * <span style="color:green;background-color:#444;padding:2px;">9-10手</span>为最后阶段，显示为绿色。
 ##### ② 分路
 ##### ③ 分别为KDA 参战率 参葬率（死亡数在团队中的占比）
+> 参战率越高红色越深，100%时达到纯红，0%时为纯白；  
+> 参葬率越高黑色越深，0%时为纯白，达到50%及以上时为纯黑。
 ##### ④ 财产总和 输出经济比（此值越大经济转化输出比率越大）
-##### ⑤ 对线结果，为stratz分析比赛10分钟时各玩家数据得出，此处共5种类型
+##### ⑤ 对线结果，为stratz分析比赛各玩家数据得出，此处共5种对线类型
 * ![stomp](./images/match1/stomp.png) 对线碾压  
 * ![victory](./images/match1/victory.png) 对线优势
 * ![tie](./images/match1/tie.png) 对线平手
 * ![fail](./images/match1/fail.png) 对线劣势
 * ![stomped](./images/match1/stomped.png) 对线被碾
+> 还有一种类型：打野
+* ![jungle](./images/match1/jungle.png) 野区霸主
 ##### ⑥ 称号系统，根据玩家表现各项数据评出
 | 称号 | 条件 |
 | :---: | :--- |
